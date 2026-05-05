@@ -1,49 +1,99 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,30:302b63,60:6d28d9,100:0f0c29&height=200&section=header&text=Parth&fontSize=52&fontColor=ffffff&fontAlignY=65&animation=fadeIn&desc=builder%20%7C%20dev%20%7C%20future%20rocket%20engineer&descAlignY=82&descSize=16&descColor=a78bfa" width="100%"/>
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=140&section=header&text=hey,%20i'm%20parth&fontSize=42&fontColor=ffffff&fontAlignY=65&animation=fadeIn" width="100%"/>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=20\&duration=2000\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&repeat=true\&width=750\&lines=hey+%F0%9F%91%8B+i'm+Parth;drop+year+%7C+JEE+in+progress;builder+mindset+%3E+perfect+execution;code+%2B+design+%2B+physics;still+early%2C+but+not+lost)](https://git.io/typing-svg)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=80&lines=class+12+%E2%80%94+PCM+%2B+code+%2B+chaotic+creativity;building+things+that+look+good+and+actually+work;pixels+%7C+particles+%7C+push+commits)](https://git.io/typing-svg)
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=undefined-parth\&color=6d28d9\&style=for-the-badge\&label=VISITORS)
+![Followers](https://img.shields.io/github/followers/undefined-parth?color=6d28d9\&style=for-the-badge\&logo=github\&label=FOLLOWERS)
 
 </div>
 
 ---
-
-<br/>
 
 ```ts
 const parth = {
-  school   : "Shri Ram Ashram Public School, Amritsar",
-  grade    : "Class 12 — PCM",
-  username : "undefined-parth",       // the error is intentional
-  builds   : ["web apps", "2D games", "VFX shots", "startup ideas"],
-  currently: "figuring out life one commit at a time 🚀",
+  alias: "undefined-parth",
+
+  currentPhase: "learning > building > repeating",
+
+  education: {
+    tenth: "Model Study High School, Amritsar",
+    twelfth: "Shri Ram Ashram Public School, Amritsar",
+    now: "Drop year — JEE preparation"
+  },
+
+  focus: [
+    "Preparing for JEE (PCM deep problem solving)",
+    "Improving TypeScript depth",
+    "Building consistency > chasing ideas",
+  ],
+  
+   learning: [
+    "Python (for simulations & problem solving)",
+    "Rocket Propulsion Basics",
+    "JEE (Physics, Chemistry, Mathematics)"
+  ],
+
+  interests: [
+    "Rocket Engineering 🚀",
+    "VFX & CGI 🎬",
+    "Engineering Curiosity (how things actually work)"
+  ],
+
+  reality: "not cracked yet — but not average either"
 };
 ```
 
-<br/>
-
 ---
 
-## ⚡ Tech Stack
+## ⚡ Arsenal
 
 <div align="center">
 
-#### 💻 Code
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+**Code**
 
-#### 🎨 Creative
-![After Effects](https://img.shields.io/badge/After%20Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white)
-![DaVinci Resolve](https://img.shields.io/badge/DaVinci%20Resolve-233A51?style=for-the-badge&logo=davinciresolve&logoColor=white)
-![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=nextdotjs\&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
+
+**Creative**
+
+![Figma](https://img.shields.io/badge/Figma-000000?style=for-the-badge\&logo=figma)
+![After Effects](https://img.shields.io/badge/After%20Effects-9999FF?style=for-the-badge\&logo=adobeaftereffects\&logoColor=white)
+![DaVinci Resolve](https://img.shields.io/badge/DaVinci%20Resolve-233A51?style=for-the-badge\&logo=davinciresolve\&logoColor=white)
 
 </div>
 
-<br/>
+---
+## ♟️ Strategic Thinking
+
+- Chess player — focused on improving calculation & pattern recognition  
+- Interested in how strategy translates into real-world systems  
+- Treating chess as a way to sharpen decision-making under constraints
+
+---
+
+## 🚀 Missions
+
+<div align="center">
+
+| Status | Project                                                     | Stack      | About                                               |
+| :----: | ----------------------------------------------------------- | ---------- | --------------------------------------------------- |
+|   🟢   | **[FinTrack](https://github.com/undefined-parth/fintrack)** | TypeScript | Personal finance tracker (loans, budgets, tracking) |
+|   🧠   | **Rocket Learning**                                         | Physics    | Self-learning propulsion, systems & basics          |
+
+</div>
+
+---
+
+## 🏆 Proof (small but real)
+
+* 🥈 Runner-up — Inter-school Web Dev Competition (IT UTSAV 2025)
+* 🚀 Participant — Future Tycoon, Amritsar (startup + idea pitching platform)
 
 ---
 
@@ -51,35 +101,26 @@ const parth = {
 
 <div align="center">
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=undefined-parth&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9"/>
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=undefined-parth&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9"/>
+[![GitHub Streak](https://streak-stats.demolab.com/?user=undefined-parth\&theme=tokyonight\&hide_border=true\&background=0d1117)](https://git.io/streak-stats)
 
-<br/><br/>
+<br/>
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=undefined-parth&theme=tokyonight&hide_border=true&background=0d1117&ring=a78bfa&fire=a78bfa&currStreakLabel=a78bfa)](https://git.io/streak-stats)
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=undefined-parth\&bg_color=0d1117\&color=a78bfa\&line=6d28d9\&point=ffffff\&area=true\&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 </div>
-
-<br/>
-
----
-
-## 🚀 What I'm Building
-
-| Project | Stack | Vibe |
-|--------|-------|------|
-| **[FinTrack](https://github.com/undefined-parth/fintrack)** | TypeScript | Personal finance tracker — income, expenses, budgets |
-| **2D City Platformer** | Godot | Flat/cartoon art, side-scroller |
-| **VFX Experiments** | After Effects · Blender | Motion & particles, no context needed |
-
-<br/>
 
 ---
 
 <div align="center">
 
-*"ship it. fix it later."*
+### 🌌 long game
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=100&section=footer" width="100%"/>
+```
+learn → build → fail → repeat → engineer → rockets
+```
+
+*"Consistency > motivation."*
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,30:302b63,60:6d28d9,100:0f0c29&height=120&section=footer&animation=fadeIn" width="100%"/>
